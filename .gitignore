@@ -1,0 +1,45 @@
+# ==========================================
+# AI Knowledge Galaxy — Root .gitignore
+# ==========================================
+
+# ---- Environment files (NEVER commit these) ----
+.env
+.env.local
+.env.production
+.env.*.local
+backend/.env
+frontend/.env
+
+# ---- Python / Backend ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+backend/venv/
+backend/.venv/
+backend/uploads/
+backend/*.egg-info/
+backend/dist/
+*.log
+
+# ---- Node / Frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/.vite/
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Supabase local ----
+.branches/
+.temp/
